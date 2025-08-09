@@ -1,0 +1,93 @@
+
+.kana-clicker-game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  height: 100vh;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+
+  background-color: #fefefe;
+  text-align: center;
+}
+
+.kana-clicker-game h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.romaji {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 1.5rem;
+}
+
+.options button {
+  padding: 15px;
+  font-size: 1.5rem;
+  background-color: #f9c3cf;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.options button:hover {
+  transform: scale(1.05);
+  background-color: #ffb6c1;
+}
+
+.kana-clicker-game p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.ninja-popup {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #fff0f6;
+  border: 2px solid #f48fb1;
+  border-radius: 10px;
+  padding: 10px 15px;
+  box-shadow: 0 0 10px rgba(255, 20, 147, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 10;
+  animation: popFade 3s ease forwards;
+}
+
+.ninja-popup img {
+  width: 50px;
+  height: 50px;
+}
+
+@keyframes popFade {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
